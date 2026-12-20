@@ -1,0 +1,627 @@
+script,module,how,resolves_to
+a0214_pmc10579373_check_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+a0214_pmc10579373_check_2026-12-17.py,csv,import,standard library
+a0214_pmc10579373_check_2026-12-17.py,importlib,import,standard library
+a0214_pmc10579373_check_2026-12-17.py,io,import,standard library
+a0214_pmc10579373_check_2026-12-17.py,json,import,standard library
+a0214_pmc10579373_check_2026-12-17.py,os,import,standard library
+a0214_pmc10579373_check_2026-12-17.py,subprocess,import,standard library
+add_bootstrap_provenance_2026-12-12.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+add_bootstrap_provenance_2026-12-12.py,csv,import,standard library
+add_bootstrap_provenance_2026-12-12.py,importlib,import,standard library
+add_bootstrap_provenance_2026-12-12.py,io,import,standard library
+add_bootstrap_provenance_2026-12-12.py,os,import,standard library
+add_bootstrap_provenance_2026-12-12b.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+add_bootstrap_provenance_2026-12-12b.py,csv,import,standard library
+add_bootstrap_provenance_2026-12-12b.py,importlib,import,standard library
+add_bootstrap_provenance_2026-12-12b.py,io,import,standard library
+add_bootstrap_provenance_2026-12-12b.py,os,import,standard library
+add_composite_definition_2026-12-13.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+add_composite_definition_2026-12-13.py,csv,import,standard library
+add_composite_definition_2026-12-13.py,importlib,import,standard library
+add_composite_definition_2026-12-13.py,io,import,standard library
+add_composite_definition_2026-12-13.py,os,import,standard library
+autoantibody_final_table_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+autoantibody_final_table_2026-12-17.py,collections,import,standard library
+autoantibody_final_table_2026-12-17.py,importlib,import,standard library
+autoantibody_final_table_2026-12-17.py,io,import,standard library
+autoantibody_final_table_2026-12-17.py,json,import,standard library
+autoantibody_final_table_2026-12-17.py,os,import,standard library
+b11_two_identification_measures_2026-12-14.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+b11_two_identification_measures_2026-12-14.py,collections,import,standard library
+b11_two_identification_measures_2026-12-14.py,copy,import,standard library
+b11_two_identification_measures_2026-12-14.py,csv,import,standard library
+b11_two_identification_measures_2026-12-14.py,hashlib,import,standard library
+b11_two_identification_measures_2026-12-14.py,importlib,import,standard library
+b11_two_identification_measures_2026-12-14.py,io,import,standard library
+b11_two_identification_measures_2026-12-14.py,json,import,standard library
+b11_two_identification_measures_2026-12-14.py,os,import,standard library
+b11_two_identification_measures_2026-12-14.py,random,import,standard library
+b11_two_identification_measures_2026-12-14.py,re,import,standard library
+b11_two_identification_measures_2026-12-14.py,subprocess,import,standard library
+b11_two_identification_measures_2026-12-14.py,sys,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+b12_supplementary_unread_sensitivity_2026-12-14.py,collections,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,csv,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,hashlib,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,importlib,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,io,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,os,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,random,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,subprocess,import,standard library
+b12_supplementary_unread_sensitivity_2026-12-14.py,sys,import,standard library
+b15_emit_2026-12-14.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+b15_emit_2026-12-14.py,collections,import,standard library
+b15_emit_2026-12-14.py,csv,import,standard library
+b15_emit_2026-12-14.py,hashlib,import,standard library
+b15_emit_2026-12-14.py,importlib,import,standard library
+b15_emit_2026-12-14.py,io,import,standard library
+b15_emit_2026-12-14.py,os,import,standard library
+b15_emit_2026-12-14.py,sys,import,standard library
+b15_emit_september_basis_2026-12-14b.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+b15_emit_september_basis_2026-12-14b.py,collections,import,standard library
+b15_emit_september_basis_2026-12-14b.py,csv,import,standard library
+b15_emit_september_basis_2026-12-14b.py,hashlib,import,standard library
+b15_emit_september_basis_2026-12-14b.py,importlib,import,standard library
+b15_emit_september_basis_2026-12-14b.py,io,import,standard library
+b15_emit_september_basis_2026-12-14b.py,os,import,standard library
+b15_emit_september_basis_2026-12-14b.py,sys,import,standard library
+b15_fix_fully_reproducible_2026-12-14c.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+b15_fix_fully_reproducible_2026-12-14c.py,collections,import,standard library
+b15_fix_fully_reproducible_2026-12-14c.py,csv,import,standard library
+b15_fix_fully_reproducible_2026-12-14c.py,hashlib,import,standard library
+b15_fix_fully_reproducible_2026-12-14c.py,importlib,import,standard library
+b15_fix_fully_reproducible_2026-12-14c.py,io,import,standard library
+b15_fix_fully_reproducible_2026-12-14c.py,os,import,standard library
+b15_fix_fully_reproducible_2026-12-14c.py,sys,import,standard library
+build_completeness_rules_sentence_2026-12-10e.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+build_completeness_rules_sentence_2026-12-10e.py,collections,from-import,standard library
+build_completeness_rules_sentence_2026-12-10e.py,csv,import,standard library
+build_completeness_rules_sentence_2026-12-10e.py,hashlib,import,standard library
+build_completeness_rules_sentence_2026-12-10e.py,importlib,import,standard library
+build_completeness_rules_sentence_2026-12-10e.py,io,import,standard library
+build_completeness_rules_sentence_2026-12-10e.py,os,import,standard library
+build_completeness_rules_sentence_2026-12-10e.py,sys,import,standard library
+build_paper_level_kit.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+build_paper_level_kit.py,collections,from-import,standard library
+build_paper_level_kit.py,copy,import,standard library
+build_paper_level_kit.py,csv,import,standard library
+build_paper_level_kit.py,importlib,import,standard library
+build_paper_level_kit.py,ingest,load_tree,"code/ingest_corpus_730acf7d.py, code/ingest_kit_114ed3cb.py, under a version-distinguishing name"
+build_paper_level_kit.py,io,import,standard library
+build_paper_level_kit.py,json,import,standard library
+build_paper_level_kit.py,normalize,load_tree,"code/normalize_corpus_6d74e56d.py, code/normalize_kit_f3a9fb31.py, under a version-distinguishing name"
+build_paper_level_kit.py,os,import,standard library
+build_paper_level_kit.py,random,import,standard library
+build_paper_level_kit.py,sys,import,standard library
+build_paper_level_kit_2026-12-07.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+build_paper_level_kit_2026-12-07.py,collections,from-import,standard library
+build_paper_level_kit_2026-12-07.py,copy,import,standard library
+build_paper_level_kit_2026-12-07.py,csv,import,standard library
+build_paper_level_kit_2026-12-07.py,importlib,import,standard library
+build_paper_level_kit_2026-12-07.py,ingest,load_tree,"code/ingest_corpus_730acf7d.py, code/ingest_kit_114ed3cb.py, under a version-distinguishing name"
+build_paper_level_kit_2026-12-07.py,io,import,standard library
+build_paper_level_kit_2026-12-07.py,json,import,standard library
+build_paper_level_kit_2026-12-07.py,normalize,load_tree,"code/normalize_corpus_6d74e56d.py, code/normalize_kit_f3a9fb31.py, under a version-distinguishing name"
+build_paper_level_kit_2026-12-07.py,os,import,standard library
+build_paper_level_kit_2026-12-07.py,random,import,standard library
+build_paper_level_kit_2026-12-07.py,sys,import,standard library
+build_repo_release.py,collections,from-import,standard library
+build_repo_release.py,csv,import,standard library
+build_repo_release.py,hashlib,import,standard library
+build_repo_release.py,io,import,standard library
+build_repo_release.py,os,import,standard library
+build_repo_release.py,re,import,standard library
+build_repo_release.py,shutil,import,standard library
+cite_two_emissions_2026-12-15.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+cite_two_emissions_2026-12-15.py,csv,import,standard library
+cite_two_emissions_2026-12-15.py,hashlib,import,standard library
+cite_two_emissions_2026-12-15.py,importlib,import,standard library
+cite_two_emissions_2026-12-15.py,io,import,standard library
+cite_two_emissions_2026-12-15.py,os,import,standard library
+cite_two_emissions_2026-12-15.py,re,import,standard library
+cite_two_emissions_2026-12-15.py,sys,import,standard library
+csv_nocomma.py,csv,import,standard library
+csv_nocomma.py,re,import,standard library
+csv_nocomma.py,sys,import,standard library
+deposit_antibodies_reagent_class_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+deposit_antibodies_reagent_class_2026-12-17.py,csv,import,standard library
+deposit_antibodies_reagent_class_2026-12-17.py,importlib,import,standard library
+deposit_antibodies_reagent_class_2026-12-17.py,io,import,standard library
+deposit_antibodies_reagent_class_2026-12-17.py,json,import,standard library
+deposit_antibodies_reagent_class_2026-12-17.py,os,import,standard library
+deposit_antibodies_reagent_class_2026-12-17.py,re,import,standard library
+deposit_licences_assemble_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+deposit_licences_assemble_2026-12-18.py,collections,import,standard library
+deposit_licences_assemble_2026-12-18.py,csv,import,standard library
+deposit_licences_assemble_2026-12-18.py,importlib,import,standard library
+deposit_licences_assemble_2026-12-18.py,io,import,standard library
+deposit_licences_assemble_2026-12-18.py,json,import,standard library
+deposit_licences_assemble_2026-12-18.py,os,import,standard library
+deposit_licences_assemble_2026-12-18.py,re,import,standard library
+deposit_paper_licences_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+deposit_paper_licences_2026-12-18.py,collections,import,standard library
+deposit_paper_licences_2026-12-18.py,csv,import,standard library
+deposit_paper_licences_2026-12-18.py,importlib,import,standard library
+deposit_paper_licences_2026-12-18.py,io,import,standard library
+deposit_paper_licences_2026-12-18.py,os,import,standard library
+deposit_paper_licences_2026-12-18.py,re,import,standard library
+deposit_snapshot_reconcile_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+deposit_snapshot_reconcile_2026-12-17.py,collections,import,standard library
+deposit_snapshot_reconcile_2026-12-17.py,csv,import,standard library
+deposit_snapshot_reconcile_2026-12-17.py,hashlib,import,standard library
+deposit_snapshot_reconcile_2026-12-17.py,importlib,import,standard library
+deposit_snapshot_reconcile_2026-12-17.py,io,import,standard library
+deposit_snapshot_reconcile_2026-12-17.py,json,import,standard library
+deposit_snapshot_reconcile_2026-12-17.py,os,import,standard library
+deposit_snapshot_reconcile_2026-12-17.py,subprocess,import,standard library
+flow_cytometry_weighted_emit_2026-12-16.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+flow_cytometry_weighted_emit_2026-12-16.py,collections,import,standard library
+flow_cytometry_weighted_emit_2026-12-16.py,csv,import,standard library
+flow_cytometry_weighted_emit_2026-12-16.py,importlib,import,standard library
+flow_cytometry_weighted_emit_2026-12-16.py,io,import,standard library
+flow_cytometry_weighted_emit_2026-12-16.py,os,import,standard library
+flow_cytometry_weighted_emit_2026-12-16.py,re,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+handcheck_emit_and_withdraw_2026-12-14.py,collections,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,csv,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,datetime,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,hashlib,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,importlib,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,io,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,os,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,re,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,scipy,from-import,declared package (==1.15.3  # imported by 3 file(s))
+handcheck_emit_and_withdraw_2026-12-14.py,subprocess,import,standard library
+handcheck_emit_and_withdraw_2026-12-14.py,sys,import,standard library
+immunology_weight_share_2026-12-15.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+immunology_weight_share_2026-12-15.py,collections,import,standard library
+immunology_weight_share_2026-12-15.py,csv,import,standard library
+immunology_weight_share_2026-12-15.py,datetime,import,standard library
+immunology_weight_share_2026-12-15.py,hashlib,import,standard library
+immunology_weight_share_2026-12-15.py,importlib,import,standard library
+immunology_weight_share_2026-12-15.py,io,import,standard library
+immunology_weight_share_2026-12-15.py,os,import,standard library
+immunology_weight_share_2026-12-15.py,subprocess,import,standard library
+immunology_weight_share_2026-12-15.py,sys,import,standard library
+import_audit_2026-12-19.py,ast,import,standard library
+import_audit_2026-12-19.py,collections,from-import,standard library
+import_audit_2026-12-19.py,csv,import,standard library
+import_audit_2026-12-19.py,hashlib,import,standard library
+import_audit_2026-12-19.py,io,import,standard library
+import_audit_2026-12-19.py,os,import,standard library
+import_audit_2026-12-19.py,re,import,standard library
+import_audit_2026-12-19.py,sys,import,standard library
+ingest_corpus_730acf7d.py,__future__,from-import,standard library
+ingest_corpus_730acf7d.py,argparse,import,standard library
+ingest_corpus_730acf7d.py,csv,import,standard library
+ingest_corpus_730acf7d.py,datetime,import,standard library
+ingest_corpus_730acf7d.py,hashlib,import,standard library
+ingest_corpus_730acf7d.py,json,import,standard library
+ingest_corpus_730acf7d.py,normalize,import,"code/normalize_corpus_6d74e56d.py, code/normalize_kit_f3a9fb31.py, under a version-distinguishing name"
+ingest_corpus_730acf7d.py,os,import,standard library
+ingest_corpus_730acf7d.py,re,import,standard library
+ingest_corpus_730acf7d.py,sys,import,standard library
+ingest_corpus_730acf7d.py,target_class,import,code/target_class.py
+ingest_kit_114ed3cb.py,__future__,from-import,standard library
+ingest_kit_114ed3cb.py,argparse,import,standard library
+ingest_kit_114ed3cb.py,csv,import,standard library
+ingest_kit_114ed3cb.py,datetime,import,standard library
+ingest_kit_114ed3cb.py,hashlib,import,standard library
+ingest_kit_114ed3cb.py,json,import,standard library
+ingest_kit_114ed3cb.py,normalize,import,"code/normalize_corpus_6d74e56d.py, code/normalize_kit_f3a9fb31.py, under a version-distinguishing name"
+ingest_kit_114ed3cb.py,os,import,standard library
+ingest_kit_114ed3cb.py,re,import,standard library
+ingest_kit_114ed3cb.py,sys,import,standard library
+ingest_kit_114ed3cb.py,target_class,import,code/target_class.py
+journal_audit_recompute.py,collections,import,standard library
+journal_audit_recompute.py,csv,import,standard library
+journal_audit_recompute.py,csv_nocomma,from-import,code/csv_nocomma.py
+journal_audit_recompute.py,glob,import,standard library
+journal_audit_recompute.py,json,import,standard library
+journal_audit_recompute.py,normalize,import,"code/normalize_corpus_6d74e56d.py, code/normalize_kit_f3a9fb31.py, under a version-distinguishing name"
+journal_audit_recompute.py,os,import,standard library
+journal_audit_recompute.py,random,import,standard library
+journal_audit_recompute.py,re,import,standard library
+journal_audit_recompute.py,recompute_results,import,code/recompute_results.py
+journal_audit_recompute.py,sys,import,standard library
+krt_composition_2026-12-15.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+krt_composition_2026-12-15.py,csv,import,standard library
+krt_composition_2026-12-15.py,datetime,import,standard library
+krt_composition_2026-12-15.py,hashlib,import,standard library
+krt_composition_2026-12-15.py,importlib,import,standard library
+krt_composition_2026-12-15.py,io,import,standard library
+krt_composition_2026-12-15.py,os,import,standard library
+krt_composition_2026-12-15.py,re,import,standard library
+krt_composition_2026-12-15.py,subprocess,import,standard library
+krt_composition_2026-12-15.py,sys,import,standard library
+make_run_tree.py,csv,import,standard library
+make_run_tree.py,hashlib,import,standard library
+make_run_tree.py,io,import,standard library
+make_run_tree.py,os,import,standard library
+make_run_tree.py,re,import,standard library
+make_run_tree.py,shutil,import,standard library
+methods_figures_2026-12-14.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+methods_figures_2026-12-14.py,collections,import,standard library
+methods_figures_2026-12-14.py,csv,import,standard library
+methods_figures_2026-12-14.py,importlib,import,standard library
+methods_figures_2026-12-14.py,io,import,standard library
+methods_figures_2026-12-14.py,json,import,standard library
+methods_figures_2026-12-14.py,os,import,standard library
+methods_figures_2026-12-14.py,sys,import,standard library
+normalize_corpus_6d74e56d.py,__future__,from-import,standard library
+normalize_corpus_6d74e56d.py,csv,import,standard library
+normalize_corpus_6d74e56d.py,os,import,standard library
+normalize_corpus_6d74e56d.py,re,import,standard library
+normalize_corpus_6d74e56d.py,typing,from-import,standard library
+normalize_corpus_6d74e56d.py,unicodedata,import,standard library
+normalize_kit_f3a9fb31.py,__future__,from-import,standard library
+normalize_kit_f3a9fb31.py,csv,import,standard library
+normalize_kit_f3a9fb31.py,os,import,standard library
+normalize_kit_f3a9fb31.py,re,import,standard library
+normalize_kit_f3a9fb31.py,typing,from-import,standard library
+normalize_kit_f3a9fb31.py,unicodedata,import,standard library
+period_comparison_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+period_comparison_2026-12-18.py,csv,import,standard library
+period_comparison_2026-12-18.py,importlib,import,standard library
+period_comparison_2026-12-18.py,io,import,standard library
+period_comparison_2026-12-18.py,json,import,standard library
+period_comparison_2026-12-18.py,numpy,import,declared package (==2.2.6  # imported by 2 file(s))
+period_comparison_2026-12-18.py,os,import,standard library
+period_comparison_2026-12-18.py,pandas,import,declared package (==2.3.3  # imported by 1 file(s))
+period_comparison_2026-12-18.py,random,import,standard library
+period_comparison_2026-12-18.py,statsmodels,import,declared package (==0.15.0  # imported by 1 file(s))
+period_emit_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+period_emit_2026-12-18.py,csv,import,standard library
+period_emit_2026-12-18.py,importlib,import,standard library
+period_emit_2026-12-18.py,io,import,standard library
+period_emit_2026-12-18.py,json,import,standard library
+period_emit_2026-12-18.py,os,import,standard library
+period_text_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+period_text_2026-12-18.py,csv,import,standard library
+period_text_2026-12-18.py,importlib,import,standard library
+period_text_2026-12-18.py,io,import,standard library
+period_text_2026-12-18.py,os,import,standard library
+period_withdraw_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+period_withdraw_2026-12-18.py,csv,import,standard library
+period_withdraw_2026-12-18.py,importlib,import,standard library
+period_withdraw_2026-12-18.py,io,import,standard library
+period_withdraw_2026-12-18.py,os,import,standard library
+provenance_reemit_2026-12-16.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+provenance_reemit_2026-12-16.py,collections,import,standard library
+provenance_reemit_2026-12-16.py,csv,import,standard library
+provenance_reemit_2026-12-16.py,hashlib,import,standard library
+provenance_reemit_2026-12-16.py,importlib,import,standard library
+provenance_reemit_2026-12-16.py,io,import,standard library
+provenance_reemit_2026-12-16.py,json,import,standard library
+provenance_reemit_2026-12-16.py,os,import,standard library
+provenance_reemit_2026-12-16.py,re,import,standard library
+provenance_reemit_2026-12-16.py,sys,import,standard library
+recompute_results.py,collections,import,standard library
+recompute_results.py,copy,import,standard library
+recompute_results.py,csv,import,standard library
+recompute_results.py,json,import,standard library
+recompute_results.py,math,import,standard library
+recompute_results.py,normalize,import,"code/normalize_corpus_6d74e56d.py, code/normalize_kit_f3a9fb31.py, under a version-distinguishing name"
+recompute_results.py,os,import,standard library
+recompute_results.py,random,import,standard library
+recompute_results.py,sys,import,standard library
+reconstruct_stdin_rows_2026-12-19.py,collections,import,standard library
+reconstruct_stdin_rows_2026-12-19.py,csv,import,standard library
+reconstruct_stdin_rows_2026-12-19.py,io,import,standard library
+reconstruct_stdin_rows_2026-12-19.py,os,import,standard library
+reconstruct_stdin_rows_2026-12-19.py,random,import,standard library
+reconstruct_stdin_rows_2026-12-19.py,sys,import,standard library
+reconstruct_stdin_rows_2026-12-19b.py,collections,import,standard library
+reconstruct_stdin_rows_2026-12-19b.py,csv,import,standard library
+reconstruct_stdin_rows_2026-12-19b.py,io,import,standard library
+reconstruct_stdin_rows_2026-12-19b.py,os,import,standard library
+reconstruct_stdin_rows_2026-12-19b.py,random,import,standard library
+reconstruct_stdin_rows_2026-12-19b.py,sys,import,standard library
+register_fixes_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+register_fixes_2026-12-17.py,csv,import,standard library
+register_fixes_2026-12-17.py,importlib,import,standard library
+register_fixes_2026-12-17.py,io,import,standard library
+register_fixes_2026-12-17.py,os,import,standard library
+register_lib_2026-12-11.py,csv,import,standard library
+register_lib_2026-12-11.py,hashlib,import,standard library
+register_lib_2026-12-11.py,inspect,import,standard library
+register_lib_2026-12-11.py,io,import,standard library
+register_lib_2026-12-11.py,os,import,standard library
+register_lib_2026-12-11.py,time,import,standard library
+register_lib_2026-12-12b.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+register_lib_2026-12-12b.py,csv,import,standard library
+register_lib_2026-12-12b.py,hashlib,import,standard library
+register_lib_2026-12-12b.py,importlib,import,standard library
+register_lib_2026-12-12b.py,inspect,import,standard library
+register_lib_2026-12-12b.py,io,import,standard library
+register_lib_2026-12-12b.py,os,import,standard library
+register_lib_2026-12-12b.py,time,import,standard library
+register_lib_2026-12-13.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+register_lib_2026-12-13.py,csv,import,standard library
+register_lib_2026-12-13.py,hashlib,import,standard library
+register_lib_2026-12-13.py,importlib,import,standard library
+register_lib_2026-12-13.py,inspect,import,standard library
+register_lib_2026-12-13.py,io,import,standard library
+register_lib_2026-12-13.py,os,import,standard library
+register_lib_2026-12-13.py,time,import,standard library
+replay_antibody_ends_2026-12-13.py,collections,import,standard library
+replay_antibody_ends_2026-12-13.py,csv,import,standard library
+replay_antibody_ends_2026-12-13.py,io,import,standard library
+replay_antibody_ends_2026-12-13.py,os,import,standard library
+replay_antibody_ends_2026-12-13.py,random,import,standard library
+replay_ci_table_bootstrap_2026-12-13.py,collections,import,standard library
+replay_ci_table_bootstrap_2026-12-13.py,csv,import,standard library
+replay_ci_table_bootstrap_2026-12-13.py,io,import,standard library
+replay_ci_table_bootstrap_2026-12-13.py,os,import,standard library
+replay_ci_table_bootstrap_2026-12-13.py,random,import,standard library
+replay_ci_table_bootstrap_2026-12-13b.py,collections,import,standard library
+replay_ci_table_bootstrap_2026-12-13b.py,csv,import,standard library
+replay_ci_table_bootstrap_2026-12-13b.py,io,import,standard library
+replay_ci_table_bootstrap_2026-12-13b.py,os,import,standard library
+replay_ci_table_bootstrap_2026-12-13b.py,random,import,standard library
+replay_kit_bootstrap_2026-12-12.py,collections,import,standard library
+replay_kit_bootstrap_2026-12-12.py,csv,import,standard library
+replay_kit_bootstrap_2026-12-12.py,io,import,standard library
+replay_kit_bootstrap_2026-12-12.py,os,import,standard library
+replay_kit_bootstrap_2026-12-12.py,random,import,standard library
+results11_step_emit_2026-12-15.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results11_step_emit_2026-12-15.py,collections,import,standard library
+results11_step_emit_2026-12-15.py,csv,import,standard library
+results11_step_emit_2026-12-15.py,hashlib,import,standard library
+results11_step_emit_2026-12-15.py,importlib,import,standard library
+results11_step_emit_2026-12-15.py,io,import,standard library
+results11_step_emit_2026-12-15.py,os,import,standard library
+results11_step_emit_2026-12-15.py,scipy,from-import,declared package (==1.15.3  # imported by 3 file(s))
+results11_step_emit_2026-12-15.py,sys,import,standard library
+results11_validation_2026-12-14.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results11_validation_2026-12-14.py,csv,import,standard library
+results11_validation_2026-12-14.py,importlib,import,standard library
+results11_validation_2026-12-14.py,io,import,standard library
+results11_validation_2026-12-14.py,json,import,standard library
+results11_validation_2026-12-14.py,os,import,standard library
+results11_validation_2026-12-14.py,re,import,standard library
+results11_validation_2026-12-14.py,scipy,from-import,declared package (==1.15.3  # imported by 3 file(s))
+results11_validation_2026-12-14.py,sys,import,standard library
+results12_reread_emit_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results12_reread_emit_2026-12-17.py,collections,import,standard library
+results12_reread_emit_2026-12-17.py,csv,import,standard library
+results12_reread_emit_2026-12-17.py,importlib,import,standard library
+results12_reread_emit_2026-12-17.py,io,import,standard library
+results12_reread_emit_2026-12-17.py,os,import,standard library
+results12_strata_emit_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results12_strata_emit_2026-12-17.py,collections,import,standard library
+results12_strata_emit_2026-12-17.py,csv,import,standard library
+results12_strata_emit_2026-12-17.py,importlib,import,standard library
+results12_strata_emit_2026-12-17.py,io,import,standard library
+results12_strata_emit_2026-12-17.py,os,import,standard library
+results1_corpus_2026-12-12.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results1_corpus_2026-12-12.py,collections,import,standard library
+results1_corpus_2026-12-12.py,csv,import,standard library
+results1_corpus_2026-12-12.py,importlib,import,standard library
+results1_corpus_2026-12-12.py,io,import,standard library
+results1_corpus_2026-12-12.py,os,import,standard library
+results1_corpus_2026-12-12.py,re,import,standard library
+results2_completeness_2026-12-12.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results2_completeness_2026-12-12.py,collections,import,standard library
+results2_completeness_2026-12-12.py,csv,import,standard library
+results2_completeness_2026-12-12.py,importlib,import,standard library
+results2_completeness_2026-12-12.py,io,import,standard library
+results2_completeness_2026-12-12.py,os,import,standard library
+results2_steps_and_antibody_2026-12-12.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results2_steps_and_antibody_2026-12-12.py,collections,import,standard library
+results2_steps_and_antibody_2026-12-12.py,csv,import,standard library
+results2_steps_and_antibody_2026-12-12.py,importlib,import,standard library
+results2_steps_and_antibody_2026-12-12.py,io,import,standard library
+results2_steps_and_antibody_2026-12-12.py,os,import,standard library
+results3_distribution_2026-12-13.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results3_distribution_2026-12-13.py,collections,import,standard library
+results3_distribution_2026-12-13.py,csv,import,standard library
+results3_distribution_2026-12-13.py,importlib,import,standard library
+results3_distribution_2026-12-13.py,io,import,standard library
+results3_distribution_2026-12-13.py,os,import,standard library
+results4_crosstab_kit_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results4_crosstab_kit_2026-12-17.py,collections,import,standard library
+results4_crosstab_kit_2026-12-17.py,csv,import,standard library
+results4_crosstab_kit_2026-12-17.py,importlib,import,standard library
+results4_crosstab_kit_2026-12-17.py,io,import,standard library
+results4_crosstab_kit_2026-12-17.py,os,import,standard library
+results6_technique_2026-12-13.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results6_technique_2026-12-13.py,collections,import,standard library
+results6_technique_2026-12-13.py,csv,import,standard library
+results6_technique_2026-12-13.py,importlib,import,standard library
+results6_technique_2026-12-13.py,io,import,standard library
+results6_technique_2026-12-13.py,os,import,standard library
+results7_steps_2026-12-13.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+results7_steps_2026-12-13.py,collections,import,standard library
+results7_steps_2026-12-13.py,csv,import,standard library
+results7_steps_2026-12-13.py,importlib,import,standard library
+results7_steps_2026-12-13.py,io,import,standard library
+results7_steps_2026-12-13.py,os,import,standard library
+screening_stages_emit_2026-12-16.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+screening_stages_emit_2026-12-16.py,collections,import,standard library
+screening_stages_emit_2026-12-16.py,csv,import,standard library
+screening_stages_emit_2026-12-16.py,glob,import,standard library
+screening_stages_emit_2026-12-16.py,importlib,import,standard library
+screening_stages_emit_2026-12-16.py,io,import,standard library
+screening_stages_emit_2026-12-16.py,os,import,standard library
+screening_stages_emit_2026-12-16.py,re,import,standard library
+section10_robustness_emit_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+section10_robustness_emit_2026-12-17.py,collections,import,standard library
+section10_robustness_emit_2026-12-17.py,csv,import,standard library
+section10_robustness_emit_2026-12-17.py,importlib,import,standard library
+section10_robustness_emit_2026-12-17.py,io,import,standard library
+section10_robustness_emit_2026-12-17.py,os,import,standard library
+section8_remove_and_reemit_2026-12-15.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+section8_remove_and_reemit_2026-12-15.py,collections,import,standard library
+section8_remove_and_reemit_2026-12-15.py,csv,import,standard library
+section8_remove_and_reemit_2026-12-15.py,hashlib,import,standard library
+section8_remove_and_reemit_2026-12-15.py,importlib,import,standard library
+section8_remove_and_reemit_2026-12-15.py,io,import,standard library
+section8_remove_and_reemit_2026-12-15.py,math,import,standard library
+section8_remove_and_reemit_2026-12-15.py,numpy,import,declared package (==2.2.6  # imported by 2 file(s))
+section8_remove_and_reemit_2026-12-15.py,os,import,standard library
+section8_remove_and_reemit_2026-12-15.py,struct,import,standard library
+section8_remove_and_reemit_2026-12-15.py,sys,import,standard library
+section8_remove_and_reemit_2026-12-15.py,zipfile,import,standard library
+section9_emit_2026-12-15.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+section9_emit_2026-12-15.py,csv,import,standard library
+section9_emit_2026-12-15.py,hashlib,import,standard library
+section9_emit_2026-12-15.py,importlib,import,standard library
+section9_emit_2026-12-15.py,io,import,standard library
+section9_emit_2026-12-15.py,os,import,standard library
+section9_emit_2026-12-15.py,re,import,standard library
+section9_emit_2026-12-15.py,sys,import,standard library
+sm3_fix_neuro_count_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+sm3_fix_neuro_count_2026-12-18.py,csv,import,standard library
+sm3_fix_neuro_count_2026-12-18.py,importlib,import,standard library
+sm3_fix_neuro_count_2026-12-18.py,io,import,standard library
+sm3_fix_neuro_count_2026-12-18.py,os,import,standard library
+sm3_policy_evidence_correction_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+sm3_policy_evidence_correction_2026-12-18.py,csv,import,standard library
+sm3_policy_evidence_correction_2026-12-18.py,importlib,import,standard library
+sm3_policy_evidence_correction_2026-12-18.py,io,import,standard library
+sm3_policy_evidence_correction_2026-12-18.py,os,import,standard library
+supplement_fixes_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_fixes_2026-12-17.py,csv,import,standard library
+supplement_fixes_2026-12-17.py,importlib,import,standard library
+supplement_fixes_2026-12-17.py,io,import,standard library
+supplement_fixes_2026-12-17.py,os,import,standard library
+supplement_fixes_2026-12-17.py,re,import,standard library
+supplement_s10_s7_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s10_s7_2026-12-17.py,collections,import,standard library
+supplement_s10_s7_2026-12-17.py,csv,import,standard library
+supplement_s10_s7_2026-12-17.py,importlib,import,standard library
+supplement_s10_s7_2026-12-17.py,io,import,standard library
+supplement_s10_s7_2026-12-17.py,os,import,standard library
+supplement_s12_s13_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s12_s13_2026-12-17.py,csv,import,standard library
+supplement_s12_s13_2026-12-17.py,importlib,import,standard library
+supplement_s12_s13_2026-12-17.py,io,import,standard library
+supplement_s12_s13_2026-12-17.py,json,import,standard library
+supplement_s12_s13_2026-12-17.py,os,import,standard library
+supplement_s14_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s14_2026-12-17.py,csv,import,standard library
+supplement_s14_2026-12-17.py,importlib,import,standard library
+supplement_s14_2026-12-17.py,io,import,standard library
+supplement_s14_2026-12-17.py,os,import,standard library
+supplement_s14_2026-12-17.py,re,import,standard library
+supplement_s15_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s15_2026-12-17.py,csv,import,standard library
+supplement_s15_2026-12-17.py,importlib,import,standard library
+supplement_s15_2026-12-17.py,io,import,standard library
+supplement_s15_2026-12-17.py,os,import,standard library
+supplement_s15_2026-12-17.py,re,import,standard library
+supplement_s16_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s16_2026-12-17.py,collections,import,standard library
+supplement_s16_2026-12-17.py,csv,import,standard library
+supplement_s16_2026-12-17.py,importlib,import,standard library
+supplement_s16_2026-12-17.py,io,import,standard library
+supplement_s16_2026-12-17.py,os,import,standard library
+supplement_s17_2026-12-18.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s17_2026-12-18.py,csv,import,standard library
+supplement_s17_2026-12-18.py,importlib,import,standard library
+supplement_s17_2026-12-18.py,io,import,standard library
+supplement_s17_2026-12-18.py,os,import,standard library
+supplement_s1_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s1_2026-12-17.py,collections,import,standard library
+supplement_s1_2026-12-17.py,csv,import,standard library
+supplement_s1_2026-12-17.py,importlib,import,standard library
+supplement_s1_2026-12-17.py,io,import,standard library
+supplement_s1_2026-12-17.py,os,import,standard library
+supplement_s6_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s6_2026-12-17.py,csv,import,standard library
+supplement_s6_2026-12-17.py,importlib,import,standard library
+supplement_s6_2026-12-17.py,io,import,standard library
+supplement_s6_2026-12-17.py,os,import,standard library
+supplement_s6_2026-12-17.py,re,import,standard library
+supplement_s8_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s8_2026-12-17.py,collections,import,standard library
+supplement_s8_2026-12-17.py,csv,import,standard library
+supplement_s8_2026-12-17.py,importlib,import,standard library
+supplement_s8_2026-12-17.py,io,import,standard library
+supplement_s8_2026-12-17.py,os,import,standard library
+supplement_s9_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_s9_2026-12-17.py,csv,import,standard library
+supplement_s9_2026-12-17.py,importlib,import,standard library
+supplement_s9_2026-12-17.py,io,import,standard library
+supplement_s9_2026-12-17.py,os,import,standard library
+supplement_s9_2026-12-17.py,subprocess,import,standard library
+supplement_sm1_fix_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_sm1_fix_2026-12-17.py,csv,import,standard library
+supplement_sm1_fix_2026-12-17.py,importlib,import,standard library
+supplement_sm1_fix_2026-12-17.py,io,import,standard library
+supplement_sm1_fix_2026-12-17.py,os,import,standard library
+supplement_sm1_fix_2026-12-17.py,re,import,standard library
+supplement_sm2_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_sm2_2026-12-17.py,csv,import,standard library
+supplement_sm2_2026-12-17.py,importlib,import,standard library
+supplement_sm2_2026-12-17.py,io,import,standard library
+supplement_sm2_2026-12-17.py,os,import,standard library
+supplement_sm2_2026-12-17.py,re,import,standard library
+supplement_sm3_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_sm3_2026-12-17.py,collections,import,standard library
+supplement_sm3_2026-12-17.py,csv,import,standard library
+supplement_sm3_2026-12-17.py,importlib,import,standard library
+supplement_sm3_2026-12-17.py,io,import,standard library
+supplement_sm3_2026-12-17.py,json,import,standard library
+supplement_sm3_2026-12-17.py,os,import,standard library
+supplement_sm3_2026-12-17.py,re,import,standard library
+supplement_sm3_fix_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_sm3_fix_2026-12-17.py,csv,import,standard library
+supplement_sm3_fix_2026-12-17.py,importlib,import,standard library
+supplement_sm3_fix_2026-12-17.py,io,import,standard library
+supplement_sm3_fix_2026-12-17.py,json,import,standard library
+supplement_sm3_fix_2026-12-17.py,os,import,standard library
+supplement_sm4_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+supplement_sm4_2026-12-17.py,csv,import,standard library
+supplement_sm4_2026-12-17.py,importlib,import,standard library
+supplement_sm4_2026-12-17.py,io,import,standard library
+supplement_sm4_2026-12-17.py,os,import,standard library
+target_class.py,__future__,from-import,standard library
+target_class.py,re,import,standard library
+title_check_a0208_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+title_check_a0208_2026-12-17.py,csv,import,standard library
+title_check_a0208_2026-12-17.py,importlib,import,standard library
+title_check_a0208_2026-12-17.py,io,import,standard library
+title_check_a0208_2026-12-17.py,os,import,standard library
+title_check_a0208_2026-12-17.py,re,import,standard library
+title_intervals_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+title_intervals_2026-12-17.py,collections,import,standard library
+title_intervals_2026-12-17.py,csv,import,standard library
+title_intervals_2026-12-17.py,importlib,import,standard library
+title_intervals_2026-12-17.py,io,import,standard library
+title_intervals_2026-12-17.py,os,import,standard library
+title_intervals_2026-12-17.py,random,import,standard library
+useofai_emit_2026-12-17.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+useofai_emit_2026-12-17.py,ast,import,standard library
+useofai_emit_2026-12-17.py,collections,import,standard library
+useofai_emit_2026-12-17.py,csv,import,standard library
+useofai_emit_2026-12-17.py,importlib,import,standard library
+useofai_emit_2026-12-17.py,io,import,standard library
+useofai_emit_2026-12-17.py,os,import,standard library
+useofai_emit_2026-12-17.py,re,import,standard library
+versions_emit_2026-12-14.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+versions_emit_2026-12-14.py,collections,import,standard library
+versions_emit_2026-12-14.py,csv,import,standard library
+versions_emit_2026-12-14.py,hashlib,import,standard library
+versions_emit_2026-12-14.py,importlib,import,standard library
+versions_emit_2026-12-14.py,io,import,standard library
+versions_emit_2026-12-14.py,os,import,standard library
+versions_emit_2026-12-14.py,re,import,standard library
+versions_emit_2026-12-14.py,sys,import,standard library
+wald_f_emit_2026-12-14b.py,<path computed at run time>,loaded by path,loaded by path at run time (file checked separately)
+wald_f_emit_2026-12-14b.py,csv,import,standard library
+wald_f_emit_2026-12-14b.py,hashlib,import,standard library
+wald_f_emit_2026-12-14b.py,importlib,import,standard library
+wald_f_emit_2026-12-14b.py,io,import,standard library
+wald_f_emit_2026-12-14b.py,os,import,standard library
+wald_f_emit_2026-12-14b.py,struct,import,standard library
+wald_f_emit_2026-12-14b.py,sys,import,standard library
+wald_f_emit_2026-12-14b.py,zipfile,import,standard library
+write_guard_2026-12-11.py,io,import,standard library
+write_guard_2026-12-11.py,os,import,standard library
+write_guard_2026-12-11.py,re,import,standard library
+write_push_md.py,hashlib,import,standard library
+write_push_md.py,io,import,standard library
+write_push_md.py,os,import,standard library

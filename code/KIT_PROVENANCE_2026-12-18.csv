@@ -1,0 +1,8 @@
+﻿file,bytes,sha256,copied_from,why
+write_guard_2026-12-11.py,5452,bdb80109087b987f2fb0f44f3afd7ba39698f18dd67e8a253fd9cf34a30337f0,../Benbenishty Team Folder/CiteZero_Shared/FROM_RAMI/00_CONTROL/write_guard_2026-12-11.py,the write guard every script uses
+register_lib_2026-12-13.py,8859,d77e937b42bf146396bc38009bdc1862664e77e1ecfbdfaa98880fbc53435125,../Benbenishty Team Folder/CiteZero_Shared/FROM_RAMI/00_CONTROL/register_lib_2026-12-13.py,"the register library, current version"
+register_lib_2026-12-12b.py,10346,abdf9647076447a70397158783c0dbe7d17f768f67b3b1bdbc79a3da8199eb32,../Benbenishty Team Folder/CiteZero_Shared/FROM_RAMI/00_CONTROL/register_lib_2026-12-12b.py,the register library as four scripts of 12-12/12-13 used it
+register_lib_2026-12-11.py,7023,1078924d4b460c6c8cd7a90009b33aa49f5cec281369cb683b6c516fd0503a94,../Benbenishty Team Folder/CiteZero_Shared/FROM_RAMI/00_CONTROL/register_lib_2026-12-11.py,the register library as three earlier scripts used it
+scoring_kit/normalize.py,117624,f3a9fb31e75112100539cb014c04c1138a34959a6191078b2ad14d2f56e81318,manuscript-corpus/reread_v2/blind13_kit/kit/scripts/normalize.py,the FROZEN blind13 kit's normalize; this is the module the figures were built with
+scoring_kit/ingest.py,68618,114ed3cb82441f23a70a38aa3970e960ec9816f27f31ee4d4b7385c716f575c5,manuscript-corpus/reread_v2/blind13_kit/kit/scripts/ingest.py,the FROZEN blind13 kit's ingest
+corpus_scripts/normalize.py,112966,6d74e56db216cc94432dc3d2c10dbcd744d766df1d0e1ed610c52475aeca66b9,manuscript-corpus/scripts/normalize.py,"the corpus scripts' normalize, loaded separately by build_paper_level_kit.py as NS"

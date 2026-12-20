@@ -1,0 +1,7 @@
+# Pinned to the versions the Methods state. Only packages actually imported by the code in
+# this folder are listed; the import count at the time of writing is in brackets.
+# Python 3.10.12
+numpy==2.2.6  # imported by 2 file(s)
+scipy==1.15.3  # imported by 3 file(s)
+pandas==2.3.3  # imported by 1 file(s)
+statsmodels==0.15.0  # imported by 1 file(s)

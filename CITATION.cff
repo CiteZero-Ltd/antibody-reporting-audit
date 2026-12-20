@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article below."
+title: "Fewer than 1 in 10 papers report antibody staining completely enough to repeat it: an audit of methods reproducibility in 1,200 papers in cancer biology, immunology and neuroscience (analysis code and data)"
+version: 1.0.0
+date-released: 2026-12-20
+repository-code: "https://github.com/CiteZero-Ltd/antibody-reporting-audit"
+license-url: "https://github.com/CiteZero-Ltd/antibody-reporting-audit/blob/v1.0.0/LICENSE"
+doi: 10.5281/zenodo.25326249
+license:
+  - AGPL-3.0-only
+  - CC-BY-4.0
+authors:
+  - family-names: Benbenishty
+    given-names: Amit
+    affiliation: "CiteZero Ltd"
+    orcid: "https://orcid.org/0000-0003-4559-5821"
+    email: amit@citezero.org
+  - family-names: Benbenishty
+    given-names: Rami
+    affiliation: "Hebrew University of Jerusalem"
+    orcid: "https://orcid.org/0000-0003-4041-9650"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25326249
+    description: "Code archive (AGPL-3.0)"
+  - type: doi
+    value: 10.5281/zenodo.25324910
+    description: "Data archive. The data are CC BY 4.0, except the sentences quoted from the source articles, which keep each article's own licence, listed per paper."
+abstract: >-
+  Analysis code and data for an audit of antibody-staining methods reporting in 1,200
+  papers across cancer biology, immunology and neuroscience. The code is licensed
+  AGPL-3.0. The data are licensed CC BY 4.0, except the sentences quoted from the source
+  articles, which keep each article's own licence, listed per paper in
+  data/paper_licences_2026-12-18b.csv.
